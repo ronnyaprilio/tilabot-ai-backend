@@ -1,0 +1,90 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Python version
+.python-version
+
+# Logs
+*.log
+
+# Model / AI files (optional but recommended)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Large datasets
+data/
+datasets/
+vectorstore/
+faiss_index/
+tilabot-lora-finetuned/
+model/
+
+# Node modules (if frontend exists)
+node_modules/
+
+# Temporary files
+tmp/
+temp/

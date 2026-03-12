@@ -1,0 +1,1000 @@
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 5 kilogram nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 1 kilo nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 6kg nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 9 kilo nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 9kg nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 7 kilo nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 1 kilo nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 6kg nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 7kg nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 6 kilogram nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 5 kilogram nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 2kg nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 2 kilo nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 8 kilo nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 2 kilo nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 2 kilo nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 7kg nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 2 kilo nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 8 kilo nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 8 kilo nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 7kg nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 1 kilo nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 2 kilo nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 1 kilo nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 2 kilogram nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 6kg nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 2 kilogram nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 1 kilo nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 6 kilogram nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 2 kilo nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 7 kilo nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 1 kilo nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 6 kilo nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 2 kilogram nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 5kg nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 3kg nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 8 kilo nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 2 kilo nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 6 kilogram nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 9kg nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 2kg nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 6 kilogram nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 9 kilo nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 7 kilo nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 1 kilo nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 9 kilo nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 8 kilo nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 2kg nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 8 kilo nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 6kg nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 2 kilo nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 5 kilogram nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 10kg nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 8 kilo nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 3 kilogram nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 1kg nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 5kg nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 6kg nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 10 kilo nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 8 kilo nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 3kg nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 1kg nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 3 kilo nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 3kg nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 9 kilo nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 9kg nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 3kg nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 5 kilo nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 3kg nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 9 kilo nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 5 kilo nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 5kg nila merah [/INST] Baik, total pesanan Anda 5 x Rp35.000 = Rp175.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 1 kilogram nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 2 kilo nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 10kg nila hitam [/INST] Baik, total pesanan Anda 10 x Rp30.000 = Rp300.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Tolong siapkan 8 kilogram nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 1kg nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 4 kilo nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 1kg nila merah [/INST] Baik, total pesanan Anda 1 x Rp35.000 = Rp35.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 5kg nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 9 kilogram nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Tolong siapkan 4 kilogram nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 5 kilogram nila hitam [/INST] Baik, total pesanan Anda 5 x Rp30.000 = Rp150.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 7 kilo nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 3kg nila hitam [/INST] Baik, total pesanan Anda 3 x Rp30.000 = Rp90.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 6 kilo nila merah [/INST] Baik, total pesanan Anda 6 x Rp35.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa per kilo kalau nila merah? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya pesan 8kg nila hitam [/INST] Baik, total pesanan Anda 8 x Rp30.000 = Rp240.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 7 kilo nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 10 kilogram nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya mau order 9 kilo nila merah [/INST] Baik, total pesanan Anda 9 x Rp35.000 = Rp315.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila hitam berapa per kg? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 3 kilo nila merah [/INST] Baik, total pesanan Anda 3 x Rp35.000 = Rp105.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 7kg nila hitam [/INST] Baik, total pesanan Anda 7 x Rp30.000 = Rp210.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 7kg nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 6 kilo nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya ingin membeli 2kg nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila hitam untuk hari ini masih tersedia? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila merah sekarang berapa? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah nila hitam masih ready? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Saya pesan 4kg nila merah [/INST] Baik, total pesanan Anda 4 x Rp35.000 = Rp140.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 8kg nila merah [/INST] Baik, total pesanan Anda 8 x Rp35.000 = Rp280.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 7 kilogram nila merah [/INST] Baik, total pesanan Anda 7 x Rp35.000 = Rp245.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya pesan 1kg nila hitam [/INST] Baik, total pesanan Anda 1 x Rp30.000 = Rp30.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Harga nila merah berapa per kg? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya pesan 4kg nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 2kg nila merah [/INST] Baik, total pesanan Anda 2 x Rp35.000 = Rp70.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Apakah stok nila merah masih ada? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 6kg nila hitam [/INST] Baik, total pesanan Anda 6 x Rp30.000 = Rp180.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Stok nila merah untuk hari ini masih tersedia? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Berapa harga nila hitam per kilo? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Mau tanya, harga nila hitam sekarang berapa? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah stok nila hitam masih ada? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Saya ingin membeli 2kg nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Tolong siapkan 2 kilogram nila hitam [/INST] Baik, total pesanan Anda 2 x Rp30.000 = Rp60.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Masih tersedia nila hitam hari ini? [/INST] Stok nila hitam masih tersedia untuk hari ini. </s>
+<s>[INST] Berapa per kilo kalau nila hitam? [/INST] Harga nila hitam saat ini adalah Rp30.000 per kilogram. </s>
+<s>[INST] Saya mau order 10 kilo nila merah [/INST] Baik, total pesanan Anda 10 x Rp35.000 = Rp350.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Saya ingin membeli 9kg nila hitam [/INST] Baik, total pesanan Anda 9 x Rp30.000 = Rp270.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Saya mau order 4 kilo nila hitam [/INST] Baik, total pesanan Anda 4 x Rp30.000 = Rp120.000. Silakan transfer ke rekening BCA 123456789123 a/n Tilabot ID. </s>
+<s>[INST] Berapa harga nila merah per kilo? [/INST] Harga nila merah saat ini adalah Rp35.000 per kilogram. </s>
+<s>[INST] Apakah nila merah masih ready? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
+<s>[INST] Masih tersedia nila merah hari ini? [/INST] Stok nila merah masih tersedia untuk hari ini. </s>
