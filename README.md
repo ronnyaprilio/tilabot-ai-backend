@@ -145,7 +145,7 @@ cp .env.example .env
 3️⃣ Run fine-tuning
 
 ```
-python train.py
+python tilabot_finetune.py
 ```
 
 4️⃣ Merge LoRA adapter
@@ -154,10 +154,10 @@ python train.py
 python merge_model.py
 ```
 
-5️⃣ Run inference
+5️⃣ Run Test Chat
 
 ```
-python inference.py
+python run_tilabot_test_chat.py
 ```
 
 ---
@@ -248,7 +248,7 @@ Minimum recommended:
 | Component | Requirement                   |
 | --------- | ----------------------------- |
 | GPU       | 8GB VRAM (RTX 3060 Ti tested) |
-| RAM       | 16GB+ recommended             |
+| RAM       | 32GB+ recommended             |
 | Storage   | ~20GB                         |
 
 Memory optimizations used:
